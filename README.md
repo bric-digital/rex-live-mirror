@@ -1,5 +1,7 @@
 # rex-live-mirror
 
+Current release: `v0.1.0`. Versions follow rex-core's rule: [RELEASING.md](https://github.com/bric-digital/rex-core/blob/main/RELEASING.md).
+
 BRIC module for capturing Q&A pairs, sources, and interactions from LLM chatbot platforms in real-time, and extracting news from discovery feeds.
 
 ## Overview
