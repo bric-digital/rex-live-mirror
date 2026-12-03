@@ -1,6 +1,6 @@
 {
   "name": "@bric/rex-live-mirror",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "REX module for capturing Q&A pairs from LLM chatbot platforms.",
   "keywords": [
     "extension",
@@ -31,10 +31,11 @@
     "test:ci": "npm run pretest && playwright test --reporter=dot",
     "test:debug": "playwright test --debug",
     "test:headed": "playwright test --headed",
-    "test:ui": "playwright test --ui"
+    "test:ui": "playwright test --ui",
+    "release:tag": "node scripts/tag-release.mjs"
   },
   "dependencies": {
-    "@bric/rex-core": "github:bric-digital/rex-core#main",
+    "@bric/rex-core": "github:bric-digital/rex-core#v0.1.0",
     "@bric/rex-lists": "github:bric-digital/rex-lists#main",
     "@bric/rex-types": "github:bric-digital/rex-types#main",
     "@mozilla/readability": "^0.6.0"
